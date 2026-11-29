@@ -5,6 +5,7 @@
   <p>
     <a href="https://photossalex.art"><img src="https://img.shields.io/badge/Portfolio-photossalex.art-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://instagram.com/photossalex"><img src="https://img.shields.io/badge/Instagram-@photossalex-0d1117?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://youtube.com/@photossalex"><img src="https://img.shields.io/badge/YouTube-photossalex-0d1117?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   </p>
 </div>
 
@@ -51,6 +52,8 @@
     <img src="https://streak-stats.demolab.com/?user=Photossalex&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub Streak" />
   </p>
   <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Photossalex&theme=rogue&hide_border=true&area=true" alt="Activity Graph" />
+    <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=photossalex&theme=rogue&area=true&hide_border=true&days=10&radius=2&custom_title=photossalex+%7C+contributions+-+last+10+days" alt="photossalex's GitHub activity graph" />
+    </a>
   </p>
 </div>
