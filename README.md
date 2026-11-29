@@ -31,7 +31,7 @@
   <h2>Spotify</h2>
   <p>
     <a href="https://open.spotify.com/user/31nrgzjsuasfyn4cs7ibfpdhi72q">
-      <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31nrgzjsuasfyn4cs7ibfpdhi72q&cover_image=true&theme=compact&show_offline=true&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+      <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31nrgzjsuasfyn4cs7ibfpdhi72q&cover_image=true&theme=compact&show_offline=false&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
     </a>
   </p>
   <p>
@@ -51,6 +51,6 @@
     <img src="https://streak-stats.demolab.com/?user=Photossalex&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub Streak" />
   </p>
   <p>
-    <img src="https://github-readme-activity-graph.onrender.com/graph?username=Photossalex&bg_color=0d1117&color=c9d1d9&line=53b14f&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Photossalex&theme=rogue&hide_border=true&area=true" alt="Activity Graph" />
   </p>
 </div>
