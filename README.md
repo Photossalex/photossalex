@@ -35,7 +35,7 @@
     </a>
   </p>
   <p>
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31nrgzjsuasfyn4cs7ibfpdhi72q&count=5" alt="Spotify Recently Played" />
+    ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31nrgzjsuasfyn4cs7ibfpdhi72q)
   </p>
 </div>
 
