@@ -5,7 +5,6 @@
   <p>
     <a href="https://photossalex.art"><img src="https://img.shields.io/badge/Portfolio-photossalex.art-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://instagram.com/photossalex"><img src="https://img.shields.io/badge/Instagram-@photossalex-0d1117?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="https://youtube.com/@photossalex"><img src="https://img.shields.io/badge/YouTube-photossalex-0d1117?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   </p>
 </div>
 
@@ -13,13 +12,12 @@
 
 ### Gear & Stack
 * **Camera & Post:** Fujifilm X-T5, Zenit E (35mm), DaVinci Resolve Studio, Lightroom, Photoshop
-* **FPV & Hardware:** Betaflight, EdgeTX / ExpressLRS, ESP32 / ESP8266, 3D printing (Creality K2, Fusion 360)
-* **Code & Homelab:** TypeScript, Next.js, Rust, Python, C++, Docker, Proxmox, Linux
+* **FPV & Hardware:** Betaflight, EdgeTX / ExpressLRS, ESP32, 3D printing (Creality K2, Fusion 360)
+* **Code & Homelab:** TypeScript, Next.js, Python, Docker, Proxmox, Linux
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=DEA584" alt="Rust" />
   <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Proxmox-0d1117?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox" />
