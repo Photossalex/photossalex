@@ -35,7 +35,7 @@
     </a>
   </p>
   <p>
-    ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31nrgzjsuasfyn4cs7ibfpdhi72q)
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31nrgzjsuasfyn4cs7ibfpdhi72q" alt="Spotify Recently Played" />
   </p>
 </div>
 
